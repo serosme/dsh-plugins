@@ -30,8 +30,8 @@
 | 15 | `@deepseek-ai/dsh-compaction-basic` | `compaction` | 上下文超限时自动摘要，让长会话能继续 | 跟随 |
 | 16 | `@deepseek-ai/dsh-command-compact` | `compaction` | 给用户的 `/compact` 命令，手动触发一次压缩 | 移除 |
 | 17 | `@deepseek-ai/dsh-compaction-tool-result-pruner` | `compaction` | 把超长工具结果截成头尾，控制上下文占用 | 跟随 |
-| 18 | `@deepseek-ai/dsh-tool-subagent-control` | `delegation` | 子代理树管理：发现、发消息、等输入 | 移除 |
-| 19 | `@deepseek-ai/dsh-tool-subagent` | `delegation` | 委派本身：起独立上下文或继承上下文的子代理 | 移除 |
+| 18 | `@deepseek-ai/dsh-tool-subagent-control` | `delegation` | 子代理树管理：发现、发消息、等输入 | 跟随 |
+| 19 | `@deepseek-ai/dsh-tool-subagent` | `delegation` | 委派本身：起独立上下文或继承上下文的子代理 | 跟随 |
 | 20 | `@deepseek-ai/dsh-workflow-ptc` | `delegation` | workflow 引擎服务，`workflow` 工具的运行基础 | 移除 |
 | 21 | `@deepseek-ai/dsh-tool-workflow` | `delegation` | 一个调用里用 JS 脚本批量扇出子代理 | 移除 |
 | 22 | `@deepseek-ai/dsh-tool-ask-user` | `tool-ask-user` | 阻塞式提问，拿到用户的选择或补充信息 | 跟随 |

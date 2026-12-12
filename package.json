@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugins",
   "type": "module",
-  "version": "1.11.2",
+  "version": "1.12.0",
   "private": true,
   "description": "Local DSH bundle: a small collection of independently switchable components.",
   "exports": {
