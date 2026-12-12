@@ -1,7 +1,14 @@
+/**
+ * Component: turn-end toast.
+ *
+ * Shows a Windows toast when a non-subagent Agent finishes a turn, unless the
+ * turn ended by being aborted. Loaded as the `notify` row of the `dsh-plugins`
+ * bundle; disabled from the Plugins page without touching anything else.
+ */
 import { execFile } from 'node:child_process'
 import process from 'node:process'
 
-export const name = 'dsh-plugins'
+export const name = 'dsh-plugins/notify'
 
 const TOAST_SCRIPT = [
   `$m=[Windows.UI.Notifications.ToastNotificationManager,Windows.UI.Notifications,ContentType=WindowsRuntime]`,

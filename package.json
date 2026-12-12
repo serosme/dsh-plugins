@@ -1,13 +1,16 @@
 {
   "name": "dsh-plugins",
   "type": "module",
+  "version": "1.11.2",
   "private": true,
+  "description": "Local DSH bundle: a small collection of independently switchable components.",
   "exports": {
-    ".": "./index.js"
+    "./notify": "./plugins/notify/notify.js"
   },
   "files": [
-    "cordis.patch.yml",
-    "index.js"
+    "README.md",
+    "plugins",
+    "presets"
   ],
   "scripts": {
     "lint": "eslint",
@@ -19,7 +22,10 @@
   },
   "dsh": {
     "bundle": {
-      "patch": "./cordis.patch.yml"
+      "patch": [
+        "./plugins/notify/patch.yml",
+        "./presets/default/patch.yml"
+      ]
     }
   }
 }

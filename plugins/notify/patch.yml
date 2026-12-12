@@ -1,0 +1,10 @@
+# Component: turn-end toast.
+#
+# One top-level Loader row = one switch on the bundle's page in Plugins.
+# Turning it off only stops the toast; every other component keeps running.
+#
+# The module lives beside this file as notify.js and is exported as
+# `dsh-plugins/notify`.
+- insert:
+    - id: notify
+      name: dsh-plugins/notify
